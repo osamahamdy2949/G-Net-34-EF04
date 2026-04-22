@@ -107,7 +107,7 @@ namespace EFCoreAssignment04
                 var account = new Account
                 {
                     CurrentBalance = 5000,
-                    AccountType = "Saving",
+                    AccountType = AccountType.Savings,
                     OpeningDate = DateTime.Now,
                     BranchId = branch.Code
                 };

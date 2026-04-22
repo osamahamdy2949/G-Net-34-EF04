@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace EFCoreAssignment04.Models
 {
-    internal class Transaction
+    public class Transaction
     {
         [Key]
         public int TransactionNumber { get; set; }

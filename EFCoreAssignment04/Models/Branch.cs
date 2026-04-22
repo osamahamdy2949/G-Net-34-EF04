@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace EFCoreAssignment04.Models
 {
-    internal class Branch
+    public class Branch
     {
         public int Code { get; set; }
         public string Name { get; set; } = default!;

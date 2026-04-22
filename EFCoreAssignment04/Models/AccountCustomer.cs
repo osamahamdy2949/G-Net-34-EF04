@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace EFCoreAssignment04.Models
 {
-    internal class AccountCustomer
+    public class AccountCustomer
     {
         public int CustomerId { get; set; } //FK
         public int AccountId { get; set; } //FK

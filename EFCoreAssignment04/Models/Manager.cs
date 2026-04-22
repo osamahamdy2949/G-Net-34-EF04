@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace EFCoreAssignment04.Models
 {
-    internal class Manager
+    public class Manager
     {
         public int Id { get; set; }
         public string FullName { get; set; } = default!;

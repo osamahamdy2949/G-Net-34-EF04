@@ -9,19 +9,19 @@ using System.Threading.Tasks;
 
 namespace EFCoreAssignment04
 {
-    internal class ApplicationDbContext : DbContext
+    public class ApplicationDbContext : DbContext
     {
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
             optionsBuilder.UseSqlServer("Server=.;DataBase = BankDb;Trusted_Connection = true;TrustServerCertificate = true");
         }
 
-        DbSet<Branch> Branches { get; set; }
-        DbSet<Account> Accounts { get; set; }
-        DbSet<Customer> Customers { get; set; }
-        DbSet<Transaction> Transactions { get; set; }
-        DbSet<Manager> managers { get; set; }
-        DbSet<AccountCustomer> AccountCustomers { get; set; }
+        public DbSet<Branch> Branches { get; set; }
+        public DbSet<Account> Accounts { get; set; }
+        public DbSet<Customer> Customers { get; set; }
+        public DbSet<Transaction> Transactions { get; set; }
+        public DbSet<Manager> managers { get; set; }
+        public DbSet<AccountCustomer> AccountCustomers { get; set; }
 
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)

@@ -1,4 +1,5 @@
-﻿using System;
+﻿using EFCoreAssignment04.Models.Enums;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -6,11 +7,11 @@ using System.Threading.Tasks;
 
 namespace EFCoreAssignment04.Models
 {
-    internal class Account
+    public class Account
     {
         public int AccountNumber { get; set; }
         public decimal CurrentBalance { get; set; }
-        public string AccountType { get; set; } = default!;
+        public AccountType AccountType { get; set; } = default!;
         public DateTime OpeningDate { get; set; }
 
         //Branch relationship

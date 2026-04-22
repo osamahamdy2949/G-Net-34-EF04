@@ -6,9 +6,9 @@
         {
             using ApplicationDbContext context = new ApplicationDbContext();
 
-            DataSeeding.Seed(context);
+            //DataSeeding.Seed(context);
 
-
+            CRUD.MainMenue(context);
         }
     }
 }
