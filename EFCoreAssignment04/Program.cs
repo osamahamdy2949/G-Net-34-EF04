@@ -4,6 +4,10 @@
     {
         static void Main(string[] args)
         {
+            using ApplicationDbContext context = new ApplicationDbContext();
+
+            DataSeeding.Seed(context);
+
 
         }
     }
